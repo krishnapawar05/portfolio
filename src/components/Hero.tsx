@@ -5,7 +5,6 @@ import { GithubIcon, LinkedinIcon } from "./SocialIcons";
 import { VideoBackground } from "./VideoBackground";
 import { PORTFOLIO_DATA } from "../data/portfolio";
 
-const HLS_URL = "https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8";
 
 interface HeroProps {
   isReady?: boolean;
@@ -58,7 +57,7 @@ export const Hero: React.FC<HeroProps> = ({ isReady = true }) => {
       className="relative min-h-screen w-full flex flex-col justify-center overflow-hidden px-4 sm:px-6 md:px-10 lg:px-16 pt-24 sm:pt-28 pb-12 lg:pb-16"
     >
       {/* Cinematic Background Video */}
-      <VideoBackground src={HLS_URL} overlayOpacity="bg-black/50" />
+      <VideoBackground />
 
       {/* Atmospheric Ambient Glows */}
       <div className="absolute top-1/4 left-1/4 -translate-x-1/2 w-[550px] h-[450px] bg-gradient-to-br from-[#4E85BF]/10 via-[#89AACC]/5 to-transparent rounded-full blur-[130px] pointer-events-none -z-10" />

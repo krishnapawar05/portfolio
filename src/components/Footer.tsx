@@ -5,7 +5,6 @@ import { VideoBackground } from "./VideoBackground";
 import { GithubIcon, LinkedinIcon, InstagramIcon, FacebookIcon } from "./SocialIcons";
 import { PORTFOLIO_DATA } from "../data/portfolio";
 
-const HLS_URL = "https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8";
 
 export const Footer: React.FC = () => {
   const marqueeRef = useRef<HTMLDivElement | null>(null);
@@ -36,12 +35,8 @@ export const Footer: React.FC = () => {
       id="contact"
       className="relative bg-bg pt-20 md:pt-28 pb-10 md:pb-14 overflow-hidden border-t border-stroke/40"
     >
-      {/* Background Video: flipped vertically with heavier 65% overlay */}
-      <VideoBackground
-        src={HLS_URL}
-        flipped={true}
-        overlayOpacity="bg-black/65"
-      />
+      {/* Background Video: flipped vertically with heavier 60% overlay */}
+      <VideoBackground flipped />
 
       {/* Marquee Section */}
       <div className="relative z-10 w-full overflow-hidden py-4 select-none mb-16 md:mb-20">
